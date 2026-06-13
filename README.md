@@ -4,7 +4,7 @@
 An interactive and dynamic Excel dashboard designed to analyze bank loan performance, track funding status, and visualize borrower demographics.
 
 ## 📷 Dashboard Preview
-![Bank Loan Dashboard](dashboard_Bank.png)
+![Bank Loan Dashboard](Screenshot_Bank.png)
 
 ## Key Features
 * **Financial KPIs:** High-level metrics tracking loan totals, funding, and interest rates.
