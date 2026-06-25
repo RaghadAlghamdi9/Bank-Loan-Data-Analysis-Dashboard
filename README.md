@@ -3,7 +3,7 @@
 ## Project Overview
 An interactive and dynamic Excel dashboard designed to analyze bank loan performance, track funding status, and visualize borrower demographics.
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 ![Bank Loan Dashboard](Screenshot_Bank.png)
 
 ## Key Features
